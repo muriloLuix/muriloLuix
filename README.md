@@ -16,7 +16,6 @@
 ### 💼 O que eu faço hoje
 
 - Desenvolvo e mantenho sistemas web em **PHP** (Laravel, Symfony e API em Lumen)
-- Integro sistemas com a **API do eSocial**
 - Modelo e otimizo consultas em **PostgreSQL** e **MySQL**
 - Trabalho no app mobile da empresa em **Flutter**
 - Uso IA no dia a dia de desenvolvimento, sempre revisando o que vai pra produção
@@ -48,7 +47,8 @@
 
 ---
 
+<!-- Troque SEU-DOMINIO pela URL fixa da sua instância na Vercel (aba Domains) -->
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=muriloLuix&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muriloLuix&layout=compact&theme=tokyonight&hide_border=true&hide=css,html,roff" alt="Linguagens"/>
+  <img height="165" src="https://SEU-DOMINIO.vercel.app/api?username=muriloLuix&show_icons=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+  <img height="165" src="https://SEU-DOMINIO.vercel.app/api/top-langs/?username=muriloLuix&layout=compact&theme=tokyonight&hide_border=true&hide=css,html,roff" alt="Linguagens"/>
 </p>
