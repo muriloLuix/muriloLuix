@@ -2,8 +2,7 @@
 
 <p align="center">
   Desenvolvedor back-end em <strong>PHP/Laravel</strong> em Curitiba-PR.<br>
-  Trabalho com sistemas de gestão previdenciária, integração com a <strong>API do eSocial</strong><br>
-  e bancos <strong>PostgreSQL</strong> e <strong>MySQL</strong>. Formado em ADS e cursando MBA em Inteligência Artificial na PUC-PR.
+  Trabalho com sistemas de gestão previdenciária e bancos <strong>PostgreSQL</strong> e <strong>MySQL</strong>. Formado em ADS e cursando MBA em Inteligência Artificial na PUC-PR.
 </p>
 
 <p align="center">
